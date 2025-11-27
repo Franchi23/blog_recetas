@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     #APPS Propias
-    'apps.usuarios'
+    'apps.usuarios',
+    'apps.post'
 ]
 
 MIDDLEWARE = [

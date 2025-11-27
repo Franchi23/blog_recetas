@@ -1,0 +1,7 @@
+from django.contrib import admin
+from apps.post.models import Post,Categorias
+
+
+# Register your models here.
+admin.site.register(Post)
+admin.site.register(Categorias)
